@@ -36,9 +36,9 @@ app = Flask(__name__)
 # Reemplazar con las credenciales del portal developer de Khipu
 # y la URL pública generada por ngrok antes de correr la app.
 # ================================================================
-KHIPU_SECRET = "6fbe7ee6b25d504d4ab67bb03c9d634d72d8c663"           # Llave secreta (formato hex, 40 chars)
-KHIPU_RECEIVER_ID = "517237"                                        # Id de cobrador (numérico)
-NGROK_URL = "https://catfight-spoof-bakeshop.ngrok-free.dev"        # Ej: https://abc123.ngrok.io
+KHIPU_SECRET = "secret_key"                              # Llave secreta (formato hex, 40 chars)
+KHIPU_RECEIVER_ID = "receiver_id"                        # Id de cobrador (numérico)
+NGROK_URL = "ngrok_url"                                  # Ej: https://abc123.ngrok.io
 
 KHIPU_API_URL = "https://khipu.com/api/2.0/payments"
 
